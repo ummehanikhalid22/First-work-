@@ -1,0 +1,47 @@
+body{
+    background-color: brown;
+    margin-top: 100px;
+    margin-bottom:100px ;
+    margin-left: 400px ;
+    margin-right: 400px ;
+}
+ul{
+    background-color: black;
+    width: 800px;
+    color: white;
+    text-align: center;
+    word-spacing: 50px;
+    
+   
+     
+}
+
+li{
+    color: white;
+    display: inline;
+   
+}
+a{
+    width: 40px;
+}
+div{
+    background-color: white;
+    padding-top: 30px;
+}
+
+#one{
+    width: 900px;
+    height: 500px;
+}
+img{
+    display: inline-block;
+    width: 200px;
+}
+figure{
+    display: inline-block;
+    align-items: center;
+   
+}
+p{
+    text-align: center;
+}
